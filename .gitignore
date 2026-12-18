@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+instance/
+static/Uploads/
+static/uploads/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.idea/
+sqlite.db
+*.db
